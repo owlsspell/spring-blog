@@ -19,7 +19,7 @@
         <div th:each="el : ${posts}" class="alert alert-info mt-2">
           <h3 th:text="${el.title}"></h3>
           <p th:text="${el.anons}"></p>
-          <a th:href="'/blog' + ${el.id}">Detail</a>
+          <a th:href="'/blog/' + ${el.id}">Detail</a>
         </div>
       </div>
     </main>
